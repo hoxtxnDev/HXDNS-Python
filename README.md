@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=250&section=header&text=HXDNS&fontSize=70&fontAlignY=35&desc=DNS+Reconnaissance+Tool+%E2%80%94+Ghost+Protocol+Evasion&descAlignY=55" width="100%" alt="HXDNS"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=250&section=header&text=HXDNS&fontSize=70&fontAlignY=35&desc=DNS+Reconnaissance+Tool+%E2%80%94+Ghost+Protocol+Evasion&descAlignY=55" width="100%" alt="HXDNS"/>
 </p>
 
 ---
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=CONTENTS&fontSize=40&fontAlignY=28&desc=Table+of+Contents+%C2%B7+%C3%8Dndice&descAlignY=48" width="100%" alt="Contents"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=CONTENTS&fontSize=40&fontAlignY=28&desc=Table+of+Contents+%C2%B7+%C3%8Dndice&descAlignY=48" width="100%" alt="Contents"/>
 
 ## 📋 **Table of Contents** / Índice
 
@@ -20,7 +20,7 @@
 | 8. [Compatibility](#-compatibility) | 8. [Compatibilidad](#-compatibility) |
 | 9. [Disclaimer](#%EF%B8%8F-disclaimer) | 9. [Descargo](#%EF%B8%8F-disclaimer) |
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=FEATURES&fontSize=40&fontAlignY=28&desc=Caracter%C3%ADsticas+%C2%B7+Funcionalidades&descAlignY=48" width="100%" alt="Features"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=FEATURES&fontSize=40&fontAlignY=28&desc=Caracter%C3%ADsticas+%C2%B7+Funcionalidades&descAlignY=48" width="100%" alt="Features"/>
 
 ## 🚀 **Features** · Características
 
@@ -37,7 +37,7 @@
 | 9 | Zero external dependencies (stdlib only) | Cero dependencias externas |
 | 10 | Semantic exit codes | Códigos de salida semánticos |
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=GHOST+PROTOCOL&fontSize=38&fontAlignY=28&desc=Evasion+Engine+%C2%B7+Motor+de+Evasi%C3%B3n&descAlignY=48" width="100%" alt="Ghost Protocol"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=GHOST+PROTOCOL&fontSize=38&fontAlignY=28&desc=Evasion+Engine+%C2%B7+Motor+de+Evasi%C3%B3n&descAlignY=48" width="100%" alt="Ghost Protocol"/>
 
 ## 👻 **Ghost Protocol** · Protocolo Fantasma
 
@@ -80,7 +80,7 @@ python hxdns.py -d example.com -w wordlist.txt --jitter 0.5 --shuffle --decoys
 python hxdns.py -d example.com -w wordlist.txt --jitter 0.3 --shuffle --threads 200
 ```
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=INSTALLATION&fontSize=38&fontAlignY=28&desc=Instalaci%C3%B3n+%C2%B7+Setup&descAlignY=48" width="100%" alt="Installation"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=INSTALLATION&fontSize=38&fontAlignY=28&desc=Instalaci%C3%B3n+%C2%B7+Setup&descAlignY=48" width="100%" alt="Installation"/>
 
 ## 📦 **Installation** · Instalación
 
@@ -97,7 +97,7 @@ python hxdns.py --help
 > ✅ **Zero dependencies.** Only Python 3.8+ required.  
 > ✅ **Cero dependencias.** Solo Python 3.8+ requerido.
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=USAGE&fontSize=40&fontAlignY=28&desc=Uso+%C2%B7+Utilizaci%C3%B3n&descAlignY=48" width="100%" alt="Usage"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=USAGE&fontSize=40&fontAlignY=28&desc=Uso+%C2%B7+Utilizaci%C3%B3n&descAlignY=48" width="100%" alt="Usage"/>
 
 ## 🔧 **Usage** · Uso
 
@@ -122,7 +122,7 @@ python hxdns.py -d <DOMAIN> [OPTIONS]
 | `--shuffle` | Randomize wordlist order | Aleatorizar orden del diccionario | `False` |
 | `--decoys` | Interleave decoy queries | Intercalar consultas señuelo | `False` |
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=EXAMPLES&fontSize=40&fontAlignY=28&desc=Ejemplos+%C2%B7+Casos+de+uso&descAlignY=48" width="100%" alt="Examples"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=EXAMPLES&fontSize=40&fontAlignY=28&desc=Ejemplos+%C2%B7+Casos+de+uso&descAlignY=48" width="100%" alt="Examples"/>
 
 ## 💻 **Examples** · Ejemplos
 
@@ -183,7 +183,7 @@ python hxdns.py -d example.com \
   -v
 ```
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=OUTPUT&fontSize=40&fontAlignY=28&desc=Salida+%C2%B7+Resultados&descAlignY=48" width="100%" alt="Output"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=OUTPUT&fontSize=40&fontAlignY=28&desc=Salida+%C2%B7+Resultados&descAlignY=48" width="100%" alt="Output"/>
 
 ## 📄 **Output** · Salida
 
@@ -255,7 +255,7 @@ python hxdns.py -d example.com \
 | `2`  | Clean run, no results | Escaneo limpio sin resultados |
 | `130`| Interrupted by user (Ctrl+C) | Interrumpido por el usuario |
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=TESTING&fontSize=40&fontAlignY=28&desc=Pruebas+%C2%B7+Verificaci%C3%B3n&descAlignY=48" width="100%" alt="Testing"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=TESTING&fontSize=40&fontAlignY=28&desc=Pruebas+%C2%B7+Verificaci%C3%B3n&descAlignY=48" width="100%" alt="Testing"/>
 
 ## 🧪 **Testing** · Pruebas
 
@@ -339,7 +339,7 @@ echo "Exit: $?"   # → 0 (findings present)
   All tests passed. No regressions.
 </pre>
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=COMPATIBILITY&fontSize=38&fontAlignY=28&desc=Compatibilidad+%C2%B7+Platforms&descAlignY=48" width="100%" alt="Compatibility"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=COMPATIBILITY&fontSize=38&fontAlignY=28&desc=Compatibilidad+%C2%B7+Platforms&descAlignY=48" width="100%" alt="Compatibility"/>
 
 ## 🔌 **Compatibility** · Compatibilidad
 
@@ -374,7 +374,7 @@ docker run --rm hxdns -d example.com
 All output uses only **ASCII characters** for maximum terminal compatibility.  
 Works on any terminal emulator — including `cmd.exe`, PowerShell, `xterm`, `PuTTY`, serial consoles.
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=DISCLAIMER&fontSize=40&fontAlignY=28&desc=Descargo+%C2%B7+Legal+Responsibility&descAlignY=48" width="100%" alt="Disclaimer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=DISCLAIMER&fontSize=40&fontAlignY=28&desc=Descargo+%C2%B7+Legal+Responsibility&descAlignY=48" width="100%" alt="Disclaimer"/>
 
 <pre style="border: 1px solid #cc0000; color: #f0e6d2; background: #1a0000; padding: 14px; font-family: 'Courier New', monospace; font-size: 13px; line-height: 1.5;">
   ╔══════════════════════════════════════════════════════════════════╗
@@ -406,7 +406,7 @@ Works on any terminal emulator — including `cmd.exe`, PowerShell, `xterm`, `Pu
   * No usarlo para fines maliciosos o dañinos
 </pre>
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=VERSION+HISTORY&fontSize=38&fontAlignY=28&desc=Historial+de+Versiones+%C2%B7+Changelog&descAlignY=48" width="100%" alt="Version History"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=VERSION+HISTORY&fontSize=38&fontAlignY=28&desc=Historial+de+Versiones+%C2%B7+Changelog&descAlignY=48" width="100%" alt="Version History"/>
 
 ## 📚 **Version History** / Historial de versiones
 
@@ -415,7 +415,7 @@ Works on any terminal emulator — including `cmd.exe`, PowerShell, `xterm`, `Pu
 | **v1.1.0** | 2026-06-18 | Ghost Protocol evasion engine — stealth, jitter, shuffle, decoys, fingerprinting |
 | **v1.0.0** | 2026-06-18 | Initial release — core features |
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=CONTRIBUTE&fontSize=40&fontAlignY=28&desc=Contribuir+%C2%B7+Colaborar&descAlignY=48" width="100%" alt="Contribute"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=CONTRIBUTE&fontSize=40&fontAlignY=28&desc=Contribuir+%C2%B7+Colaborar&descAlignY=48" width="100%" alt="Contribute"/>
 
 ## 🤝 **Contribute** · Contribuir
 
@@ -443,7 +443,7 @@ git push origin main
 
 ---
 
-<img src="https://capsul-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=200&section=footer&text=HXDNS&fontSize=50&fontAlignY=40&desc=Star+%C2%B7+Fork+%C2%B7+PR+%E2%80%94+every+contribution+matters&descAlignY=58" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=200&section=footer&text=HXDNS&fontSize=50&fontAlignY=40&desc=Star+%C2%B7+Fork+%C2%B7+PR+%E2%80%94+every+contribution+matters&descAlignY=58" width="100%" alt="Footer"/>
 
 <div align="center">
 
