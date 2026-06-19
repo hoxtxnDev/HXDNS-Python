@@ -1,37 +1,24 @@
-
- /$$   /$$ /$$$$$$$$ /$$   /$$ /$$$$$$$   /$$$$$$ 
-| $$  /$$/| $$_____/| $$$ | $$| $$__  $$ /$$__  $$
-| $$ /$$/ | $$      | $$$$| $$| $$  \ $$| $$  \__/
-| $$$$$/  | $$$$$   | $$ $$ $$| $$  | $$|  $$$$$$ 
-| $$  $$  | $$__/   | $$  $$$$| $$  | $$ \____  $$
-| $$\  $$ | $$      | $$\  $$$| $$  | $$ /$$  \ $$
-| $$ \  $$| $$$$$$$$| $$ \  $$| $$$$$$$/|  $$$$$$/
-|__/  \__/|________/|__/  \__/|_______/  \______/ 
-
 ```
-                         _   _  _____  _   _  _____
-                        | | | ||  __ \| \ | |/ ____|
-                      __| |_ _| |  | |  \| | (___  
-                     / _` |_ _| |  | | . ` |\___ \ 
-                    | (_| |_ _| |__| | |\  |____) |
-                     \__,_|___|_____/|_| \_|_____/ 
+                     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+              ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+             ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
+            ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
+           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░███░░░░░███░░▓▓▓▓▓▓▓▓▓▓▓▓▓
+           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
+            ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
+             ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+              ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                       ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+                       ▒▒  HXDNS  ▒▒
+                       ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+
+              👁️  DNS Recon Tool  👁️
+         Multi-threaded · Stdlib only · RFC 1035
 ```
-
-<br>
-
-<div align="center">
-
-# ⚡ **hxdns** &nbsp;·&nbsp; DNS Recon CLI
-
-**Multi-threaded DNS reconnaissance tool for security audits**  
-**Herramienta de reconocimiento DNS multi-hilo para auditorías de seguridad**
-
-[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue?logo=python&logoColor=white)](https://python.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![stdlib](https://img.shields.io/badge/stdlib-100%25-orange)](#)
-[![Platform: Windows/Linux/macOS](https://img.shields.io/badge/platform-windows%20%7C%20linux%20%7C%20macOS-lightgrey)](#)
-
-</div>
 
 ---
 
@@ -337,10 +324,38 @@ Works on any terminal emulator — including `cmd.exe`, PowerShell, `xterm`, `Pu
 
 ---
 
+## 🤝 **Contribute** · Contribuir
+
+**hxdns** is open-source and welcomes contributions of all kinds:
+
+| Area | EN | ES |
+|------|----|-----|
+| 🐛 **Bugs** | Open an issue with reproduction steps | Abre un issue con pasos para reproducir |
+| 💡 **Ideas** | Feature requests via GitHub Issues | Solicitudes de funcionalidad |
+| 🔧 **Code** | PRs reviewed within 72h | PRs revisados dentro de 72h |
+| 📖 **Docs** | Translations, examples, typos | Traducciones, ejemplos, erratas |
+| 🧪 **Testing** | Add test cases for edge scenarios | Añadir casos de prueba |
+
+```bash
+# Contribute in 3 steps / Contribuye en 3 pasos
+git clone https://github.com/hoxtxnDev/hxdns.git
+cd hxdns
+# ... hack, hack, hack ...
+git commit -m "feat: your contribution"
+git push origin main
+```
+
+> 💬 **Questions?** Open a [Discussion](https://github.com/hoxtxnDev/hxdns/discussions)  
+> 💬 **¿Preguntas?** Abre un [Discussion](https://github.com/hoxtxnDev/hxdns/discussions)
+
+---
+
 <div align="center">
 
-**hxdns** · © 2026 **[@hoxtxnDev](https://github.com/hoxtxnDev)** · MIT License
+**hxdns** · © 2026 **[@hoxtxnDev](https://github.com/hoxtxnDev)** · MIT License  
+Made with 👁️ for the security community
 
-⭐ **Star this repo if you find it useful** · **Dale estrella si te es útil**
+⭐ **Star · Fork · PR — every contribution matters**  
+⭐ **Estrella · Fork · PR — cada contribución cuenta**
 
 </div>
