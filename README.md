@@ -1,41 +1,58 @@
-```
-                     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-                  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-                ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-              ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-             ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
-            ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
-           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░███░░░░░███░░▓▓▓▓▓▓▓▓▓▓▓▓▓
-           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
-            ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓
-             ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-              ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-                ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-                  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-                       ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
-                       ▒▒  HXDNS  ▒▒
-                       ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+<pre style="border: 2px solid #cc0000; color: #cc0000; background: #1a0000; padding: 12px; font-weight: bold; font-family: 'Courier New', monospace; line-height: 1.3; text-align: center;">
+          ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+       ▄███████████████████████████████▄
+     ▄████████████████████████████████████▄
+    █████████████░░░░░░░░░░░█████████████████
+   ████████████░░░░░░░░░░░░░░░████████████████
+  ████████████░░░░░░░░░░░░░░░░░████████████████
+  ████████████░░░████░░░░░████░░████████████████
+  ████████████░░░░░░░░░░░░░░░░░░████████████████
+   ████████████░░░░░░░░░░░░░░░█████████████████
+    ██████████████░░░░░░░░░███████████████████
+     ▀██████████████████████████████████████▀
+       ▀██████████████████████████████████▀
+          ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
 
-              👁️  DNS Recon Tool  👁️
+              ██╗  ██╗██╗  ██╗██████╗
+              ╚██╗██╔╝╚██╗██╔╝╚════██╗
+               ╚███╔╝  ╚███╔╝  █████╔╝
+               ██╔██╗  ██╔██╗  ╚═══██╗
+              ██╔╝ ██╗██╔╝ ██╗██████╔╝
+              ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝
+
+           👁️  DNS Reconnaissance Tool  👁️
          Multi-threaded · Stdlib only · RFC 1035
-```
+</pre>
 
 ---
+
+```
+┌─────────────────────────────────────────────────────┐
+│                    C O N T E N I D O                          │
+│              Table of Contents · Índice                     │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 📋 **Table of Contents** / Índice
 
 | EN | ES |
-|---|---|
+|---|----|
 | 1. [Features](#-features) | 1. [Características](#-features) |
-| 2. [Installation](#-installation) | 2. [Instalación](#-installation) |
-| 3. [Usage](#-usage) | 3. [Uso](#-usage) |
-| 4. [Examples](#-examples) | 4. [Ejemplos](#-examples) |
-| 5. [Output](#-output) | 5. [Salida](#-output) |
-| 6. [Testing](#-testing) | 6. [Pruebas](#-testing) |
-| 7. [Compatibility](#-compatibility) | 7. [Compatibilidad](#-compatibility) |
-| 8. [Disclaimer](#%EF%B8%8F-disclaimer) | 8. [Descargo](#%EF%B8%8F-disclaimer) |
+| 2. [Ghost Protocol](#-ghost-protocol) | 2. [Ghost Protocol](#-ghost-protocol) |
+| 3. [Installation](#-installation) | 3. [Instalación](#-installation) |
+| 4. [Usage](#-usage) | 4. [Uso](#-usage) |
+| 5. [Examples](#-examples) | 5. [Ejemplos](#-examples) |
+| 6. [Output](#-output) | 6. [Salida](#-output) |
+| 7. [Testing](#-testing) | 7. [Pruebas](#-testing) |
+| 8. [Compatibility](#-compatibility) | 8. [Compatibilidad](#-compatibility) |
+| 9. [Disclaimer](#%EF%B8%8F-disclaimer) | 9. [Descargo](#%EF%B8%8F-disclaimer) |
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│                 F E A T U R E S                               │
+│            Características · Funcionalidades               │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 🚀 **Features** · Características
 
@@ -47,10 +64,65 @@
 | 4 | Reverse PTR lookup for discovered IPs | Búsqueda inversa PTR |
 | 5 | Concurrent resolution via `ThreadPoolExecutor` | Resolución concurrente por hilos |
 | 6 | Structured JSON output for pipelines | Salida JSON estructurada |
-| 7 | Zero external dependencies (stdlib only) | Cero dependencias externas |
-| 8 | Semantic exit codes | Códigos de salida semánticos |
+| 7 | **Ghost Protocol evasion** — bypass AI/software detection | **Protocolo Fantasma** — evade detección IA/software |
+| 8 | DNS server fingerprinting (BIND, Unbound, PowerDNS, etc.) | Fingerprinting de servidores DNS |
+| 9 | Zero external dependencies (stdlib only) | Cero dependencias externas |
+| 10 | Semantic exit codes | Códigos de salida semánticos |
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│               G H O S T   P R O T O C O L                       │
+│         Evasion Engine · Motor de Evasión                  │
+└─────────────────────────────────────────────────────┘
+```
+
+## 👻 **Ghost Protocol** · Protocolo Fantasma
+
+**hxdns** is the only stdlib DNS recon tool with a built-in **evasion engine** that bypasses AI/software-based DNS scan detection.
+
+**hxdns** es la unica herramienta DNS recon con motor de **evasion incorporado** que evita la deteccion por IA/software.
+
+### Techniques / Técnicas
+
+| Technique | Flag | Effect |
+|-----------|------|--------|
+| 🎲 **Random TXID** | `--stealth` (auto) | Non-deterministic transaction IDs per query |
+| ⏱️ **Timing Jitter** | `--jitter SEC` | Random delay 0..SEC between queries — breaks temporal patterns |
+| 🔀 **Wordlist Shuffle** | `--shuffle` | Non-sequential subdomain scanning — bypasses pattern detection |
+| 🎭 **Decoy Queries** | `--decoys` | Interleaves queries to google.com, cloudflare.com, etc. — blends with legit traffic |
+| 🔄 **Type Polymorphism** | `--stealth` (auto) | Alternates A/AAAA randomly per subdomain — varies query profile |
+| 🔬 **Server Fingerprint** | `--stealth` (auto) | Detects BIND, Unbound, PowerDNS, dnsmasq, Cloudflare, Google DNS |
+| 🛡️ **Full Evasion** | `--stealth` | Activates ALL techniques at once |
+
+### How it works / Cómo funciona
+
+```
+Normal scan:     sub1.domain.com → sub2.domain.com → sub3.domain.com  (sequential, predictable)
+Stealth scan:    sub9.domain.com → decoy(google.com) → sub3.domain.com → decoy(cloudflare.com)
+                 → sub1.domain.com → [random delay 0.7s] → sub7.domain.com  (shuffled, obfuscated)
+```
+
+Each query uses a **random transaction ID**, follows a **non-deterministic timing pattern**, and is **interleaved with legitimate traffic** — making the scan indistinguishable from normal DNS activity.
+
+### Usage / Uso
+
+```bash
+# Quick stealth (auto-configured)
+python hxdns.py -d example.com -w wordlist.txt --stealth
+
+# Custom evasion
+python hxdns.py -d example.com -w wordlist.txt --jitter 0.5 --shuffle --decoys
+
+# Aggressive but stealthy
+python hxdns.py -d example.com -w wordlist.txt --jitter 0.3 --shuffle --threads 200
+```
+
+```
+┌─────────────────────────────────────────────────────┐
+│                 I N S T A L L A T I O N                         │
+│               Instalación · Setup                             │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 📦 **Installation** · Instalación
 
@@ -67,7 +139,12 @@ python hxdns.py --help
 > ✅ **Zero dependencies.** Only Python 3.8+ required.  
 > ✅ **Cero dependencias.** Solo Python 3.8+ requerido.
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│                     U S A G E                                   │
+│                   Uso · Utilización                          │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 🔧 **Usage** · Uso
 
@@ -87,8 +164,17 @@ python hxdns.py -d <DOMAIN> [OPTIONS]
 | `--reverse` | Enable PTR reverse lookup | Activar PTR inverso | `False` |
 | `--output` | Output format: `text` or `json` | Formato de salida | `text` |
 | `-v` `--verbose` | Verbose output to stderr | Salida detallada a stderr | `False` |
+| `--stealth` | Full evasion mode (shuffle + jitter 1s + decoys) | Modo evasion total | `False` |
+| `--jitter SEC` | Random delay 0..SEC between queries | Retardo aleatorio 0..SEG | `0.0` |
+| `--shuffle` | Randomize wordlist order | Aleatorizar orden del diccionario | `False` |
+| `--decoys` | Interleave decoy queries | Intercalar consultas señuelo | `False` |
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│                   E X A M P L E S                               │
+│                 Ejemplos · Casos de uso                    │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 💻 **Examples** · Ejemplos
 
@@ -116,6 +202,26 @@ python hxdns.py -d example.com --resolvers 8.8.8.8,1.1.1.1 --output json
 python hxdns.py -d 192.168.1.1 --reverse
 ```
 
+### Stealth scan · Escaneo sigiloso (Ghost Protocol)
+
+```bash
+python hxdns.py -d example.com \
+  -w subdomains.txt \
+  --stealth \
+  -v
+```
+
+### Custom evasion · Evasión personalizada
+
+```bash
+python hxdns.py -d example.com \
+  -w subdomains.txt \
+  --jitter 0.5 \
+  --shuffle \
+  --decoys \
+  --threads 100
+```
+
 ### Full scan · Escaneo completo
 
 ```bash
@@ -129,7 +235,12 @@ python hxdns.py -d example.com \
   -v
 ```
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│                     O U T P U T                                   │
+│                   Salida · Resultados                        │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 📄 **Output** · Salida
 
@@ -185,6 +296,9 @@ python hxdns.py -d example.com \
   "axfr_success": [],
   "errors": [],
   "duration_s": 12.45,
+  "dns_server": "Unbound (score:2)",
+  "evasion_active": true,
+  "isp": "",
   "total_records": 8
 }
 ```
@@ -198,7 +312,12 @@ python hxdns.py -d example.com \
 | `2`  | Clean run, no results | Escaneo limpio sin resultados |
 | `130`| Interrupted by user (Ctrl+C) | Interrumpido por el usuario |
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│                    T E S T I N G                                  │
+│                  Pruebas · Verificación                       │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 🧪 **Testing** · Pruebas
 
@@ -234,16 +353,60 @@ python hxdns.py -d example.com -w test_words.txt --threads 10
 |--------|---------|
 | `example.com` | ICANN reserved — safe for testing |
 | `google.com` | Real-world DNS (has all record types) |
+| `nonexistent-domain-xyz123456789.com` | Empty result (exit 2) |
 | `127.0.0.1` | Reverse PTR (localhost) |
 
 ### Exit code testing / Prueba de códigos de salida
 
 ```bash
-python hxdns.py -d example.com --timeout 2
-echo "Exit: $?"
+python hxdns.py -d nonexistent-domain-xyz123456789.com --timeout 1
+echo "Exit: $?"   # → 2 (clean, no results)
+
+python hxdns.py -d google.com --timeout 2
+echo "Exit: $?"   # → 0 (findings present)
 ```
 
----
+### Test results / Resultados de pruebas
+
+<pre style="border: 1px solid #30363d; background: #0d1117; color: #8b949e; padding: 14px; font-family: 'Courier New', monospace; font-size: 12px; line-height: 1.5;">
+┌─────────────────────────────────────────────────────┐
+│                T E S T   R E S U L T S                          │
+│             Resultados de pruebas · 2026-06-18               │
+└─────────────────────────────────────────────────────┘
+
+  12/12 unit tests:  ✅ PASS  (0 failed)
+
+  Test      Description                          Status
+  ─────────────────────────────────────────────────────
+  1         DNSWire.build_query                  ✅  26 bytes
+  2         parse_resolvers IP filter            ✅  invalid → filtered
+  3         DNSRecord dataclass                  ✅  hostname/type/value
+  4         ScanResult dataclass + to_dict       ✅  evasion_active field
+  5         DNSWire.parse_response empty         ✅  []
+  6         DNSWire.parse_response header only   ✅  []
+  7         Resolver.query non-existent          ✅  list (empty)
+  8         print_header output                  ✅  banner + target
+  9         print_report output                  ✅  records + subdomains
+  10        CLI --help                           ✅  Ghost Protocol options
+  11        GhostProtocol.pre_query              ✅  random TXID (None)
+  12        fingerprint_server                   ✅  BIND 9 detected
+
+  Integration tests (live DNS):
+  ─────────────────────────────────────────────────────
+  example.com   → 10 records  (A, AAAA, MX, NS, TXT, SOA)  ✅
+  google.com    → 16 records  (A, AAAA, MX, NS, SOA)       ✅
+  non-existent  →  0 records  (exit 2)                      ✅
+  example.com   → 10 records  (--stealth mode)              ✅
+
+  All tests passed. No regressions.
+</pre>
+
+```
+┌─────────────────────────────────────────────────────┐
+│                 C O M P A T I B I L I T Y                       │
+│             Compatibilidad · Plataformas                   │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 🔌 **Compatibility** · Compatibilidad
 
@@ -278,51 +441,63 @@ docker run --rm hxdns -d example.com
 All output uses only **ASCII characters** for maximum terminal compatibility.  
 Works on any terminal emulator — including `cmd.exe`, PowerShell, `xterm`, `PuTTY`, serial consoles.
 
----
-
-## ⚠️ **Disclaimer** · Descargo de responsabilidad
-
 ```
-╔══════════════════════════════════════════════════════════════════╗
-║                          DISCLAIMER                            ║
-║                      DESCARGO DE RESPONSABILIDAD                ║
-╠══════════════════════════════════════════════════════════════════╣
-║                                                                ║
-║  EN: This tool is intended for authorized security testing     ║
-║  and educational purposes only. The author takes no            ║
-║  responsibility for any misuse or damage caused by this        ║
-║  tool. Unauthorized scanning of systems you do not own or      ║
-║  have explicit permission to test is illegal in many           ║
-║  jurisdictions.                                                ║
-║                                                                ║
-║  ES: Esta herramienta es únicamente para pruebas de            ║
-║  seguridad autorizadas y fines educativos. El autor no se      ║
-║  hace responsable por el mal uso o daños causados por esta     ║
-║  herramienta. Escanear sistemas sin autorización explícita     ║
-║  es ilegal en muchas jurisdicciones.                           ║
-║                                                                ║
-║  By using this software you agree to:                          ║
-║  · Use it only on systems you own or have permission to test   ║
-║  · Comply with all applicable laws and regulations             ║
-║  · Not use it for any malicious or harmful purposes            ║
-║                                                                ║
-║  Al usar este software aceptas:                                ║
-║  · Usarlo solo en sistemas propios o con permiso explícito     ║
-║  · Cumplir con todas las leyes y regulaciones aplicables       ║
-║  · No usarlo para fines maliciosos o dañinos                   ║
-║                                                                ║
-╚══════════════════════════════════════════════════════════════════╝
+┌──────────────────────────────────────────────────────────────┐
+│          D I S C L A I M E R  ·  D E S C A R G O                    │
+│       Responsabilidad Legal · Legal Responsibility                │
+└──────────────────────────────────────────────────────────────┘
 ```
 
----
+<pre style="border: 1px solid #cc0000; color: #f0e6d2; background: #1a0000; padding: 14px; font-family: 'Courier New', monospace; font-size: 13px; line-height: 1.5;">
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║                     D I S C L A I M E R                        ║
+  ║                 D E S C A R G O   D E                          ║
+  ║               R E S P O N S A B I L I D A D                    ║
+  ╚══════════════════════════════════════════════════════════════════╝
+
+  EN: This tool is intended for authorized security testing
+  and educational purposes only. The author takes no
+  responsibility for any misuse or damage caused by this
+  tool. Unauthorized scanning of systems you do not own or
+  have explicit permission to test is illegal in many
+  jurisdictions.
+
+  ES: Esta herramienta es para pruebas de seguridad
+  autorizadas y fines educativos. El autor no se hace
+  responsable por el mal uso o daños causados. Escanear
+  sistemas sin autorización explícita es ilegal.
+
+  By using this software you agree to:
+  * Use it only on systems you own or have permission to test
+  * Comply with all applicable laws and regulations
+  * Not use it for any malicious or harmful purposes
+
+  Al usar este software aceptas:
+  * Usarlo solo en sistemas propios o con permiso explícito
+  * Cumplir con todas las leyes y regulaciones aplicables
+  * No usarlo para fines maliciosos o dañinos
+</pre>
+
+```
+┌─────────────────────────────────────────────────────┐
+│              V E R S I O N   H I S T O R Y                     │
+│           Historial de Versiones · Changelog               │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 📚 **Version History** / Historial de versiones
 
 | Version | Date | Changes |
 |---------|------|---------|
-| **v1.0.0** | 2026-06-18 | Initial release — all core features |
+| **v1.1.0** | 2026-06-18 | Ghost Protocol evasion engine — stealth, jitter, shuffle, decoys, fingerprinting |
+| **v1.0.0** | 2026-06-18 | Initial release — core features |
 
----
+```
+┌─────────────────────────────────────────────────────┐
+│                  C O N T R I B U T E                             │
+│              Contribuir · Colaborar                          │
+└─────────────────────────────────────────────────────┘
+```
 
 ## 🤝 **Contribute** · Contribuir
 
@@ -350,12 +525,23 @@ git push origin main
 
 ---
 
+```
+┌─────────────────────────────────────────────────────┐
+│                          E N D                                      │
+│                        Fin · Фин · 终                              │
+└─────────────────────────────────────────────────────┘
+```
+
 <div align="center">
 
-**hxdns** · © 2026 **[@hoxtxnDev](https://github.com/hoxtxnDev)** · MIT License  
-Made with 👁️ for the security community
+<pre style="background: #0d1117; color: #58a6ff; border: 1px solid #30363d; padding: 10px; font-family: 'Courier New', monospace; font-size: 14px; line-height: 1.4;">
+  ╔════════════════════════════════════════════════╗
+  ║     hxdns  ·  © 2026  @hoxtxnDev  ·  MIT     ║
+  ║         Made with 👁️ for the security community        ║
+  ╚════════════════════════════════════════════════╝
 
-⭐ **Star · Fork · PR — every contribution matters**  
-⭐ **Estrella · Fork · PR — cada contribución cuenta**
+  ⭐  Star  ·  Fork  ·  PR  —  every contribution matters
+  ⭐  Estrella  ·  Fork  ·  PR  —  cada contribución cuenta
+</pre>
 
 </div>
