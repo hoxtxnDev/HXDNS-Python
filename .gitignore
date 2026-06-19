@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyw
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.eggs/
+
+# Environment
+.env
+.env.*
+venv/
+.venv/
+env/
+virtualenv/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Project specific
+test_words.txt
+output/
+*.log

@@ -2,6 +2,19 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=250&section=header&text=HXDNS&fontSize=70&fontAlignY=35&desc=DNS+Reconnaissance+Tool+%E2%80%94+Ghost+Protocol+Evasion&descAlignY=55" width="100%" alt="HXDNS"/>
 </p>
 
+<p align="center">
+  <a href="https://github.com/hoxtxnDev/HXDNS-Python/actions/workflows/tests.yml"><img src="https://github.com/hoxtxnDev/HXDNS-Python/actions/workflows/tests.yml/badge.svg" alt="Tests"/></a>
+  <img src="https://img.shields.io/badge/python-3.8%2B-blue" alt="Python 3.8+"/>
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-lightgrey" alt="Platform"/>
+</p>
+
+<!--
+  GitHub Topics to add manually in the repository settings:
+  python, cybersecurity, dns, osint, red-team, penetration-testing,
+  reconnaissance, security-tools, cli, hacking
+-->
+
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=header&text=CONTENTS&fontSize=40&fontAlignY=28&desc=Table+of+Contents+%C2%B7+%C3%8Dndice&descAlignY=48" width="100%" alt="Contents"/>
@@ -86,7 +99,7 @@ python hxdns.py -d example.com -w wordlist.txt --jitter 0.3 --shuffle --threads 
 
 ```bash
 # Clone / Clonar
-git clone https://github.com/hoxtxnDev/hxdns.git
+git clone https://github.com/hoxtxnDev/HXDNS-Python.git
 cd hxdns
 
 # No dependencies needed! Just run.
@@ -431,15 +444,15 @@ Works on any terminal emulator — including `cmd.exe`, PowerShell, `xterm`, `Pu
 
 ```bash
 # Contribute in 3 steps / Contribuye en 3 pasos
-git clone https://github.com/hoxtxnDev/hxdns.git
+git clone https://github.com/hoxtxnDev/HXDNS-Python.git
 cd hxdns
 # ... hack, hack, hack ...
 git commit -m "feat: your contribution"
 git push origin main
 ```
 
-> 💬 **Questions?** Open a [Discussion](https://github.com/hoxtxnDev/hxdns/discussions)  
-> 💬 **¿Preguntas?** Abre un [Discussion](https://github.com/hoxtxnDev/hxdns/discussions)
+> 💬 **Questions?** Open a [Discussion](https://github.com/hoxtxnDev/HXDNS-Python/discussions)  
+> 💬 **¿Preguntas?** Abre un [Discussion](https://github.com/hoxtxnDev/HXDNS-Python/discussions)
 
 ---
 
